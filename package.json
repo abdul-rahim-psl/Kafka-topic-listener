@@ -1,0 +1,12 @@
+{
+  "name": "kafka-topic-listener",
+  "version": "1.0.0",
+  "description": "Standalone Kafka listener for observing quote and transfer message payloads on Mojaloop topics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

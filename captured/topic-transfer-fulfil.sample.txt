@@ -1,0 +1,78 @@
+[topic-transfer-fulfil] partition=0 offset=0 key=null
+{
+  "from": "payeefsp",
+  "to": "testingtoolkitdfsp",
+  "id": "01KWKM9DQA556C4WHWGNDQW401",
+  "content": {
+    "uriParams": {
+      "id": "01KWKM9DQA556C4WHWGNDQW401"
+    },
+    "headers": {
+      "content-type": "application/vnd.interoperability.transfers+json;version=2.0",
+      "date": "Fri, 03 Jul 2026 09:17:32 GMT",
+      "fspiop-source": "payeefsp",
+      "fspiop-destination": "testingtoolkitdfsp",
+      "authorization": "Bearer 7718fa9b-be13-3fe7-87f0-a12cf1628168",
+      "traceparent": "00-0de7c318aaa6eb9014844010f6a11d57-5993edd5e131fb50-01",
+      "tracestate": "acmevendor=eyJzcGFuSWQiOiI1OTkzZWRkNWUxMzFmYjUwIiwidGltZUFwaVByZXBhcmUiOiIxNzgzMDcwMjQ2NjUyIn0=",
+      "user-agent": "axios/1.8.2",
+      "content-length": "136",
+      "accept-encoding": "gzip, compress, deflate, br",
+      "host": "ml-api-adapter:3000",
+      "connection": "close"
+    },
+    "payload": "data:application/vnd.interoperability.transfers+json;version=2.0;base64,eyJjb21wbGV0ZWRUaW1lc3RhbXAiOiIyMDI2LTA3LTAzVDA5OjE3OjMyLjA2MFoiLCJ0cmFuc2ZlclN0YXRlIjoiQ09NTUlUVEVEIiwiZnVsZmlsbWVudCI6IkUtUmdHay1weHYzc0p6dmJHNFZZVG5fN0ZHSXdWQU92eVdTVWpEdmZZX1kifQ==",
+    "context": {},
+    "payloadDecoded": {
+      "completedTimestamp": "2026-07-03T09:17:32.060Z",
+      "transferState": "COMMITTED",
+      "fulfilment": "E-RgGk-pxv3sJzvbG4VYTn_7FGIwVAOvyWSUjDvfY_Y"
+    }
+  },
+  "type": "application/json",
+  "metadata": {
+    "correlationId": "01KWKM9DQA556C4WHWGNDQW401",
+    "event": {
+      "type": "fulfil",
+      "action": "commit",
+      "createdAt": "2026-07-03T09:17:32.082Z",
+      "state": {
+        "status": "success",
+        "code": 0,
+        "description": "action successful"
+      }
+    },
+    "trace": {
+      "service": "TransfersByIDPut",
+      "traceId": "0de7c318aaa6eb9014844010f6a11d57",
+      "spanId": "7ef68dea68fcd7bd",
+      "sampled": 1,
+      "flags": "01",
+      "parentSpanId": "5993edd5e131fb50",
+      "startTimestamp": "2026-07-03T09:17:32.068Z",
+      "tags": {
+        "tracestate": "acmevendor=eyJzcGFuSWQiOiI3ZWY2OGRlYTY4ZmNkN2JkIiwidGltZUFwaVByZXBhcmUiOiIxNzgzMDcwMjQ2NjUyIiwidGltZUFwaUZ1bGZpbCI6IjE3ODMwNzAyNTIwNzQifQ==",
+        "transactionType": "transfer",
+        "transactionAction": "fulfil",
+        "source": "payeefsp",
+        "destination": "testingtoolkitdfsp",
+        "serviceName": "ml-api-adapter-service",
+        "auditType": "transactionFlow",
+        "contentType": "httpRequest",
+        "operation": "fulfilTransfer",
+        "httpMethod": "put",
+        "httpPath": "/transfers/01KWKM9DQA556C4WHWGNDQW401",
+        "transferId": "01KWKM9DQA556C4WHWGNDQW401",
+        "transactionId": "01KWKM9DQA556C4WHWGNDQW401"
+      },
+      "tracestates": {
+        "acmevendor": {
+          "spanId": "7ef68dea68fcd7bd",
+          "timeApiPrepare": "1783070246652",
+          "timeApiFulfil": "1783070252074"
+        }
+      }
+    },
+    "protocol.createdAt": 1783070252082
+  }
+}

@@ -1,0 +1,74 @@
+[topic-quotes-put] partition=0 offset=1 key=null
+{
+  "from": "payeefsp",
+  "to": "testingtoolkitdfsp",
+  "id": "01KWKM9QM592T798KPN2NY1Q20",
+  "content": {
+    "requestId": "1783070252775:6cc162047483:1:mr4pvii8:10016__undefined",
+    "headers": {
+      "content-type": "application/vnd.interoperability.quotes+json;version=2.0",
+      "date": "Fri, 03 Jul 2026 09:17:32 GMT",
+      "fspiop-source": "payeefsp",
+      "fspiop-destination": "testingtoolkitdfsp",
+      "authorization": "Bearer 7718fa9b-be13-3fe7-87f0-a12cf1628168",
+      "traceparent": "00-c704dad82b8c0fbc608447f13919dcf2-358253ba9642d828-01",
+      "tracestate": "acmevendor=eyJzcGFuSWQiOiIzNTgyNTNiYTk2NDJkODI4In0=,tx_callback_start_ts=1783070252772",
+      "user-agent": "axios/1.8.2",
+      "content-length": "1311",
+      "accept-encoding": "gzip, compress, deflate, br",
+      "host": "quoting-service:3002",
+      "connection": "close"
+    },
+    "payload": {
+      "transferAmount": {
+        "amount": "100",
+        "currency": "XXX"
+      },
+      "expiration": "2026-07-03T09:18:32.770Z",
+      "ilpPacket": "AYIDVwAAAAAAD0JAIGcucGF5ZWVmc3AubXNpc2RuLjI3NzEzODAzOTEyLjMwggMqZXlKeGRXOTBaVWxrSWpvaU1ERkxWMHROT1ZGTk5Ua3lWRGM1T0V0UVRqSk9XVEZSTWpBaUxDSjBjbUZ1YzJGamRHbHZia2xrSWpvaU1ERkxWMHROT1ZGTk5Ua3lWRGM1T0V0UVRqSk9XVEZSTWpFaUxDSjBjbUZ1YzJGamRHbHZibFI1Y0dVaU9uc2ljMk5sYm1GeWFXOGlPaUpVVWtGT1UwWkZVaUlzSW1sdWFYUnBZWFJ2Y2lJNklsQkJXVVZTSWl3aWFXNXBkR2xoZEc5eVZIbHdaU0k2SWtOUFRsTlZUVVZTSW4wc0luQmhlV1ZsSWpwN0luQmhjblI1U1dSSmJtWnZJanA3SW5CaGNuUjVTV1JVZVhCbElqb2lUVk5KVTBST0lpd2ljR0Z5ZEhsSlpHVnVkR2xtYVdWeUlqb2lNamMzTVRNNE1ETTVNVElpTENKd1lYSjBlVk4xWWtsa1QzSlVlWEJsSWpvaU16QWlMQ0ptYzNCSlpDSTZJbkJoZVdWbFpuTndJbjE5TENKd1lYbGxjaUk2ZXlKd1lYSjBlVWxrU1c1bWJ5STZleUp3WVhKMGVVbGtWSGx3WlNJNklrMVRTVk5FVGlJc0luQmhjblI1U1dSbGJuUnBabWxsY2lJNklqUTBNVEl6TkRVMk56ZzVJaXdpWm5Od1NXUWlPaUowWlhOMGFXNW5kRzl2Ykd0cGRHUm1jM0FpZlN3aWNHVnljMjl1WVd4SmJtWnZJanA3SW1OdmJYQnNaWGhPWVcxbElqcDdJbVpwY25OMFRtRnRaU0k2SWtacGNuTjBibUZ0WlMxVVpYTjBJaXdpYkdGemRFNWhiV1VpT2lKTVlYTjBibUZ0WlMxVVpYTjBJbjBzSW1SaGRHVlBaa0pwY25Sb0lqb2lNVGs0TkMwd01TMHdNU0o5ZlN3aVpYaHdhWEpoZEdsdmJpSTZJakl3TWpZdE1EY3RNRE5VTURrNk1UZzZNekl1Tnpjd1dpSXNJbUZ0YjNWdWRDSTZleUpoYlc5MWJuUWlPaUl4TURBaUxDSmpkWEp5Wlc1amVTSTZJbGhZV0NKOWZRAA",
+      "condition": "MQefPY5LPjZuG3tSMb1hYGMscNXM9Q-LFwX1esCgIGM"
+    },
+    "uriParams": {
+      "id": "01KWKM9QM592T798KPN2NY1Q20"
+    },
+    "spanContext": {
+      "service": "QuotesByIdPut",
+      "traceId": "c704dad82b8c0fbc608447f13919dcf2",
+      "spanId": "6500720204ba0de9",
+      "sampled": 1,
+      "flags": "01",
+      "parentSpanId": "358253ba9642d828",
+      "startTimestamp": "2026-07-03T09:17:32.777Z",
+      "tags": {
+        "tracestate": "acmevendor=eyJzcGFuSWQiOiI2NTAwNzIwMjA0YmEwZGU5In0=,tx_callback_start_ts=1783070252772"
+      },
+      "tracestates": {
+        "acmevendor": {
+          "spanId": "6500720204ba0de9"
+        },
+        "tx_callback_start_ts": "1783070252772"
+      }
+    },
+    "id": "01KWKM9QM592T798KPN2NY1Q20",
+    "type": "quote",
+    "action": "put",
+    "context": {
+      "isIsoApi": false
+    }
+  },
+  "type": "quote",
+  "metadata": {
+    "correlationId": "01KWKM9QM592T798KPN2NY1Q20",
+    "event": {
+      "type": "quote",
+      "action": "put",
+      "createdAt": "2026-07-03T09:17:32.781Z",
+      "state": {
+        "status": "success",
+        "code": 0,
+        "description": "action successful"
+      }
+    },
+    "protocol.createdAt": 1783070252790
+  }
+}

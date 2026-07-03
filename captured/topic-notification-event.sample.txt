@@ -1,0 +1,88 @@
+[topic-notification-event] partition=0 offset=6 key=null
+{
+  "from": "testingtoolkitdfsp",
+  "to": "payeefsp",
+  "id": "01KWKM9DQA556C4WHWGNDQW401",
+  "content": {
+    "uriParams": {},
+    "headers": {
+      "accept": "application/vnd.interoperability.transfers+json;version=2.0",
+      "content-type": "application/vnd.interoperability.transfers+json;version=2.0",
+      "date": "Fri, 03 Jul 2026 09:17:26 GMT",
+      "fspiop-source": "testingtoolkitdfsp",
+      "authorization": "{$inputs.TTK_BEARER_TOKEN}",
+      "traceparent": "00-0de7c318aaa6eb9014844010f6a11d57-0000000000000004-01",
+      "user-agent": "axios/1.8.4",
+      "accept-encoding": "gzip, compress, deflate, br",
+      "host": "ml-api-adapter:3000",
+      "connection": "keep-alive"
+    },
+    "payload": {
+      "transferId": "01KWKM9DQA556C4WHWGNDQW401",
+      "payerFsp": "testingtoolkitdfsp",
+      "payeeFsp": "payeefsp",
+      "amount": {
+        "amount": "100",
+        "currency": "XXX"
+      },
+      "expiration": "2026-07-03T09:18:25.793Z",
+      "ilpPacket": "AYIDNAAAAAAAD0JAHWcucGF5ZWVmc3AubXNpc2RuLjI3NzEzODAzOTEyggMKZXlKeGRXOTBaVWxrSWpvaU1ERkxWMHROT1VSUlFUVTFOa00wVjBoWFIwNUVVVmMwTURBaUxDSjBjbUZ1YzJGamRHbHZia2xrSWpvaU1ERkxWMHROT1VSUlFUVTFOa00wVjBoWFIwNUVVVmMwTURFaUxDSjBjbUZ1YzJGamRHbHZibFI1Y0dVaU9uc2ljMk5sYm1GeWFXOGlPaUpVVWtGT1UwWkZVaUlzSW1sdWFYUnBZWFJ2Y2lJNklsQkJXVVZTSWl3aWFXNXBkR2xoZEc5eVZIbHdaU0k2SWtOUFRsTlZUVVZTSW4wc0luQmhlV1ZsSWpwN0luQmhjblI1U1dSSmJtWnZJanA3SW5CaGNuUjVTV1JVZVhCbElqb2lUVk5KVTBST0lpd2ljR0Z5ZEhsSlpHVnVkR2xtYVdWeUlqb2lNamMzTVRNNE1ETTVNVElpTENKbWMzQkpaQ0k2SW5CaGVXVmxabk53SW4xOUxDSndZWGxsY2lJNmV5SndZWEowZVVsa1NXNW1ieUk2ZXlKd1lYSjBlVWxrVkhsd1pTSTZJazFUU1ZORVRpSXNJbkJoY25SNVNXUmxiblJwWm1sbGNpSTZJalEwTVRJek5EVTJOemc1SWl3aVpuTndTV1FpT2lKMFpYTjBhVzVuZEc5dmJHdHBkR1JtYzNBaWZTd2ljR1Z5YzI5dVlXeEpibVp2SWpwN0ltTnZiWEJzWlhoT1lXMWxJanA3SW1acGNuTjBUbUZ0WlNJNklrWnBjbk4wYm1GdFpTMVVaWE4wSWl3aWJHRnpkRTVoYldVaU9pSk1ZWE4wYm1GdFpTMVVaWE4wSW4wc0ltUmhkR1ZQWmtKcGNuUm9Jam9pTVRrNE5DMHdNUzB3TVNKOWZTd2laWGh3YVhKaGRHbHZiaUk2SWpJd01qWXRNRGN0TUROVU1EazZNVGc2TWpVdU56a3pXaUlzSW1GdGIzVnVkQ0k2ZXlKaGJXOTFiblFpT2lJeE1EQWlMQ0pqZFhKeVpXNWplU0k2SWxoWVdDSjlmUQA",
+      "condition": "mWJN1ApyQWX8fIGYRwyv4y7TU8-bjlKU0VK0Oz9rxM0"
+    },
+    "context": {
+      "cyrilResult": {
+        "participantName": "testingtoolkitdfsp",
+        "currencyId": "XXX",
+        "amount": "100"
+      }
+    }
+  },
+  "type": "application/json",
+  "metadata": {
+    "correlationId": "01KWKM9DQA556C4WHWGNDQW401",
+    "event": {
+      "type": "notification",
+      "action": "prepare",
+      "createdAt": "2026-07-03T09:17:30.889Z",
+      "state": {
+        "status": "success",
+        "code": 0,
+        "description": "action successful"
+      },
+      "id": "f40bfc7e-35e0-4773-8b83-f03129198581"
+    },
+    "trace": {
+      "service": "cl_transfer_position",
+      "traceId": "0de7c318aaa6eb9014844010f6a11d57",
+      "spanId": "c6d53e4bec4dc135",
+      "sampled": 1,
+      "flags": "01",
+      "parentSpanId": "bacd7fb28b799ba3",
+      "startTimestamp": "2026-07-03T09:17:29.840Z",
+      "tags": {
+        "tracestate": "acmevendor=eyJzcGFuSWQiOiJjNmQ1M2U0YmVjNGRjMTM1IiwidGltZUFwaVByZXBhcmUiOiIxNzgzMDcwMjQ2NjUyIn0=",
+        "transactionType": "transfer",
+        "transactionAction": "prepare",
+        "transactionId": "01KWKM9DQA556C4WHWGNDQW401",
+        "source": "testingtoolkitdfsp",
+        "payerFsp": "testingtoolkitdfsp",
+        "payeeFsp": "payeefsp",
+        "serviceName": "ml-api-adapter-service",
+        "auditType": "transactionFlow",
+        "contentType": "httpRequest",
+        "operation": "prepareTransfer",
+        "httpMethod": "post",
+        "transferId": "01KWKM9DQA556C4WHWGNDQW401",
+        "processedAsBatch": true,
+        "binId": "0-0"
+      },
+      "tracestates": {
+        "acmevendor": {
+          "spanId": "c6d53e4bec4dc135",
+          "timeApiPrepare": "1783070246652"
+        }
+      }
+    },
+    "protocol.createdAt": 1783070250942
+  }
+}

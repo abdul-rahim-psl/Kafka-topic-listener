@@ -1,0 +1,98 @@
+[topic-quotes-post] partition=0 offset=1 key=null
+{
+  "from": "testingtoolkitdfsp",
+  "to": "payeefsp",
+  "id": "01KWKM9QM592T798KPN2NY1Q20",
+  "content": {
+    "requestId": "1783070252684:6cc162047483:1:mr4pvii8:10015__undefined",
+    "headers": {
+      "accept": "application/vnd.interoperability.quotes+json;version=2.0",
+      "content-type": "application/vnd.interoperability.quotes+json;version=2.0",
+      "date": "Fri, 03 Jul 2026 09:17:32 GMT",
+      "fspiop-source": "testingtoolkitdfsp",
+      "fspiop-destination": "payeefsp",
+      "authorization": "{$inputs.TTK_BEARER_TOKEN}",
+      "traceparent": "00-c704dad82b8c0fbc608447f13919dcf2-0000000100000003-01",
+      "user-agent": "axios/1.8.4",
+      "content-length": "604",
+      "accept-encoding": "gzip, compress, deflate, br",
+      "host": "quoting-service:3002",
+      "connection": "keep-alive"
+    },
+    "payload": {
+      "quoteId": "01KWKM9QM592T798KPN2NY1Q20",
+      "transactionId": "01KWKM9QM592T798KPN2NY1Q21",
+      "payer": {
+        "partyIdInfo": {
+          "partyIdType": "MSISDN",
+          "partyIdentifier": "44123456789",
+          "fspId": "testingtoolkitdfsp"
+        },
+        "personalInfo": {
+          "complexName": {
+            "firstName": "Firstname-Test",
+            "lastName": "Lastname-Test"
+          },
+          "dateOfBirth": "1984-01-01"
+        }
+      },
+      "payee": {
+        "partyIdInfo": {
+          "partyIdType": "MSISDN",
+          "partyIdentifier": "27713803912",
+          "partySubIdOrType": "30",
+          "fspId": "payeefsp"
+        }
+      },
+      "amountType": "RECEIVE",
+      "amount": {
+        "amount": "100",
+        "currency": "XXX"
+      },
+      "transactionType": {
+        "scenario": "TRANSFER",
+        "initiator": "PAYER",
+        "initiatorType": "CONSUMER"
+      },
+      "note": "test"
+    },
+    "uriParams": {},
+    "spanContext": {
+      "service": "QuotesPost",
+      "traceId": "c704dad82b8c0fbc608447f13919dcf2",
+      "spanId": "a9c39ee82aaf8588",
+      "sampled": 1,
+      "flags": "01",
+      "startTimestamp": "2026-07-03T09:17:32.686Z",
+      "tags": {
+        "tracestate": "acmevendor=eyJzcGFuSWQiOiJhOWMzOWVlODJhYWY4NTg4In0="
+      },
+      "tracestates": {
+        "acmevendor": {
+          "spanId": "a9c39ee82aaf8588"
+        }
+      }
+    },
+    "id": "01KWKM9QM592T798KPN2NY1Q20",
+    "type": "quote",
+    "action": "post",
+    "context": {
+      "isIsoApi": false
+    }
+  },
+  "type": "quote",
+  "metadata": {
+    "correlationId": "01KWKM9QM592T798KPN2NY1Q20",
+    "event": {
+      "type": "quote",
+      "action": "post",
+      "createdAt": "2026-07-03T09:17:32.688Z",
+      "state": {
+        "status": "success",
+        "code": 0,
+        "description": "action successful"
+      }
+    },
+    "protocol.createdAt": 1783070252696
+  }
+}
